@@ -9,7 +9,7 @@
 <body>
     
     <centre>
-        <form>
+        <form method="get" action="Register.html" autocomplete="off">
     <table border="2">
         <colgroup span="2" style="background-color: aliceblue;">
         <caption>
@@ -26,7 +26,7 @@
         <tr>
             <th>Name</th>
             <td>
-            <input type="text" id="name" placeholder="enter your name" required >
+            <input type="text" name="Name" id="name" placeholder="enter your name" required >
 
             </td>
 
@@ -35,7 +35,7 @@
             <th>Age</th>
             <td>
 
-                <input type="number" id="Age" placeholder="enter your age" min="18" max="60" required>
+                <input type="number" name="Age" id="Age" placeholder="enter your age" style="width: 163px;" min="18" max="60" required>
 
             </td>
         </tr>
@@ -54,7 +54,19 @@
 
             <td>
 
-                <input type="number" id="Phone" maxlength="10" placeholder=" enter you digits" required>
+                <input type="number" name="Phone No." id="Phone" maxlength="10" placeholder=" enter you digits" required>
+            </td>
+        </tr>
+
+        <tr>
+
+            <th>
+
+                <label>Gmail</label>
+            </th>
+
+            <td>
+                <input type="email" placeholder="enter your mail">
             </td>
         </tr>
 
@@ -62,7 +74,7 @@
 
             <th>Nationality </th>
             <td>
-            <input type="text" id="Nationality" placeholder="Indian" readonly>
+            <input type="text" name="Nationality" id="Nationality" placeholder="Indian" readonly>
             </td>
         </tr>
         <tr>
@@ -84,15 +96,79 @@
                 
             </td>
         </tr>
+        <tr>
 
+            <th>
+
+                <label>Photo</label>
+                <td>
+
+                    <input name="Photo" type="file" accept=".pdf, .jpg, .mp4">
+                </td>
+            </th>
+        </tr>
+
+        <tr>
+
+
+            <th>Education</th>
+
+
+            <td>
+
+                <select name="Education" >
+
+
+                   <option>select option</option>
+                    <option value="10th">10th</option>
+                    <option vallue="12th">12th</option>
+                    <option value="B.Tech">B.Tech</option>
+                    <option value="BBA"> BBA</option>
+
+                </select required>
+            </td>
+        </tr>
+        <tr>
+
+            <th>
+
+                <label>Feedback</label>
+            </th>
+
+                <td>
+                    <textarea name="feedback"  rows="5" cols="35" placeholder="Enter your Feedback"></textarea>
+                </td>
+            
+        </tr>
+
+        <tr>
+
+            <th>
+                <label>Rating</label>
+            </th>
+            
+            <td>
+
+                <input min="1" max="5" type="range" oninput="this.nextElementSibling.value=this.value">
+
+                <Output>0</Output>
+            </td>
+        </tr>
         
         <tr>
             
-            <td colspan="2">
-                <center>
+            <td colspan="1">
+               <center>
             <button type="submit"> Submit</button>
-          </center>
+                </center>
 
+            </td>
+
+            <td>
+                <center>
+                <button type="reset">reset</button>
+
+                </center>
             </td>
             
         </tr>
